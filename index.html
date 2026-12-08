@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kahve Dükkanı · Kırk yıllık hatır, ilk yudumda başlar</title>
+  <!-- CSS dosyasını bu sayfaya bağlayan satır -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bu projede yalnızca ana sayfa var; başka sayfaya gidecek linkler şimdilik "#" -->
+
+  <!-- HERO: fotoğraf arkada, üstünde menü ve karşılama metni -->
+  <section class="hero">
+    <img class="hero-gorsel" src="images/hero.jpg" width="2560" height="1253"
+         alt="Barista, latte art yapılmış bir fincan kahveyi elinde tutuyor">
+
+    <!-- ÜST BÖLÜM: logo, menü ve arama yan yana (Flexbox) -->
+    <header class="ust-bar">
+      <a class="logo" href="index.html">
+        <img src="images/logo.png" width="136" height="136" alt="Kahve Dükkanı ana sayfa">
+      </a>
+      <nav class="menu" aria-label="Ana menü">
+        <a href="#menu">Menü</a>
+        <a href="#kahveler">Kahveler</a>
+        <a href="#kesfet">Keşfet</a>
+        <a href="#">Kurumsal</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a class="menu-vurgu" href="#iletisim">İletişim</a>
+      </nav>
+      <a class="arama" href="#" aria-label="Ara">
+        <img src="images/ikon-arama.png" width="25" height="25" alt="">
+      </a>
+    </header>
+
+    <div class="hero-metin">
+      <p class="hero-selam">Hoşgeldiniz!</p>
+      <h1>Kırk yıllık hatır, ilk yudumda başlar!</h1>
+      <p class="hero-aciklama">Ferahlatıcı kahvelerle dolu menümüz, günün her anına eşsiz ve unutulmaz bir lezzet katıyor</p>
+      <a class="buton buton-beyaz" href="#kahveler">Sipariş ver</a>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- KATEGORİLER: dört ikon (Grid ile dört eşit kolon) -->
+    <section class="kategoriler" id="menu">
+      <div class="kategori-izgara">
+        <a class="kategori" href="#kahveler">
+          <img src="images/ikon-sicak-kahve.png" width="76" height="75" alt="">
+          <span>Sıcak kahve</span>
+        </a>
+        <a class="kategori" href="#kahveler">
+          <img src="images/ikon-soguk-kahve.png" width="51" height="65" alt="">
+          <span>Soğuk kahveler</span>
+        </a>
+        <a class="kategori" href="#kahveler">
+          <img src="images/ikon-icecekler.png" width="51" height="68" alt="">
+          <span>İçecekler</span>
+        </a>
+        <a class="kategori" href="#tatlilar">
+          <img src="images/ikon-tatli.png" width="64" height="76" alt="">
+          <span>Tatlılar</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ÖZEL KAHVELERİMİZ: üç ürün kartı -->
+    <section class="vitrin" id="kahveler">
+      <h2>Özel kahvelerimiz</h2>
+      <div class="kapsayici kaydirici">
+        <button class="ok ok-sol" type="button" aria-label="Önceki">
+          <img src="images/ikon-ok.png" width="47" height="30" alt="">
+        </button>
+
+        <div class="urunler">
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/turk-kahvesi.jpg" width="131" height="114" alt="Köpüklü Türk kahvesi">
+            </div>
+            <h3>Türk kahvesi</h3>
+            <p>Köpüğünden son damlasına kadar geleneksel usullerle pişirilen Türk kahvesi.</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/sutlu-turk-kahvesi.jpg" width="246" height="176" alt="Türk kahvesi ve yanında bir bardak süt">
+            </div>
+            <h3>Sütlü Türk kahvesi</h3>
+            <p>Köpüğünden son damlasına kadar geleneksel usullerle pişirilen sütlü Türk kahvesi</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/sutlu-dibek-turk-kahvesi.jpg" width="261" height="189" alt="Türk kahvesi, süt ve dibek kahvesi tozu">
+            </div>
+            <h3>Sütlü dibek Türk kahvesi</h3>
+            <p>Kahve dükkanının özenle seçilmiş çekirdekleriyle hazırlanır.</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+        </div>
+
+        <button class="ok ok-sag" type="button" aria-label="Sonraki">
+          <img src="images/ikon-ok.png" width="47" height="30" alt="">
+        </button>
+      </div>
+    </section>
+
+    <!-- ÖZEL TATLILARIMIZ: üç ürün kartı -->
+    <section class="vitrin vitrin-tatli" id="tatlilar">
+      <h2>Özel tatlılarımız</h2>
+      <div class="kapsayici kaydirici">
+        <button class="ok ok-sol" type="button" aria-label="Önceki">
+          <img src="images/ikon-ok.png" width="47" height="30" alt="">
+        </button>
+
+        <div class="urunler">
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/frambuazli-cheesecake.jpg" width="242" height="155" alt="Frambuaz soslu cheesecake dilimi">
+            </div>
+            <h3>Frambuazlı cheesecake</h3>
+            <p>Ufalanmış bisküvi ve tereyağından oluşan bir taban, taze/krema peynirli yoğurt bir dolgu ve üzerine eklenen frambuaz sosuyla hazırlanan tatlıdır</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/tiramisu.jpg" width="161" height="173" alt="Tiramisu dilimi">
+            </div>
+            <h3>Tiramisu</h3>
+            <p>Espressoya batırılmış bisküvilerin mascarpone peynirli krema ile katmanlanıp üzerine kakao serpilerek hazırlanan İtalyan tatlısıdır.</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+
+          <article class="urun">
+            <button class="kalp" type="button" aria-label="Favorilere ekle">
+              <img src="images/ikon-kalp.png" width="24" height="23" alt="">
+            </button>
+            <div class="urun-gorsel">
+              <img src="images/havuclu-kek.jpg" width="167" height="179" alt="Havuçlu kek dilimi">
+            </div>
+            <h3>Havuçlu kek</h3>
+            <p>Hamuruna rendelenmiş havuç eklenerek hazırlanan, genellikle tarçın ve cevizle zenginleştirilen nemli ve aromatik bir tatlı kektir</p>
+            <a class="buton buton-koyu" href="#">Sipariş ver</a>
+          </article>
+        </div>
+
+        <button class="ok ok-sag" type="button" aria-label="Sonraki">
+          <img src="images/ikon-ok.png" width="47" height="30" alt="">
+        </button>
+      </div>
+    </section>
+
+    <!-- KEŞFET BANDI: bej zemin, metin ve buton -->
+    <section class="kesfet" id="kesfet">
+      <div class="kapsayici">
+        <div class="kesfet-ic">
+          <h2>En iyi kahve<br>çekirdeklerine göz atın</h2>
+          <a class="buton buton-koyu buton-hap" href="#">Ürünlerimizi keşfedin</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÜLTEN: e-posta formu -->
+    <section class="bulten">
+      <div class="kapsayici">
+        <h2>Katılın ve %15 indirim kazanın!</h2>
+        <p>Bültenimize abone olun ve %15 indirim kodu kazanın.</p>
+        <form class="bulten-form" action="#">
+          <label class="gizli" for="eposta">E-posta adresi</label>
+          <input id="eposta" type="email" name="eposta" placeholder="Email Adresi">
+          <button class="buton buton-koyu buton-hap buton-form" type="submit">Üye Ol!</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ALT BÖLÜM: logo, dört link kolonu ve sosyal medya (Grid) -->
+  <footer class="alt-bilgi" id="iletisim">
+    <div class="alt-bilgi-ic">
+      <a class="alt-logo" href="index.html">
+        <img src="images/logo.png" width="136" height="136" alt="Kahve Dükkanı">
+      </a>
+
+      <div class="alt-kolon">
+        <h2>Mahremiyet</h2>
+        <ul>
+          <li><a href="#">Kullanım Koşulları</a></li>
+          <li><a href="#">Gizlilik Politikası</a></li>
+          <li><a href="#">Çerezler</a></li>
+        </ul>
+      </div>
+
+      <div class="alt-kolon">
+        <h2>Servis</h2>
+        <ul>
+          <li><a href="#">Mağaza</a></li>
+          <li><a href="#">Önceden Sipariş Ver</a></li>
+          <li><a href="#menu">Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="alt-kolon" id="hakkimizda">
+        <h2>Hakkımızda</h2>
+        <ul>
+          <li><a href="#">Konumu Bul</a></li>
+          <li><a href="#">Hakkımızdakiler</a></li>
+          <li><a href="#">Hikayemiz</a></li>
+        </ul>
+      </div>
+
+      <div class="alt-kolon">
+        <h2>Bilgi</h2>
+        <ul>
+          <li><a href="#">Planlar Ve Fiyatlandırma</a></li>
+          <li><a href="#">Urun Satışları</a></li>
+          <li><a href="#">Çalışma Saatleri</a></li>
+        </ul>
+      </div>
+
+      <div class="sosyal">
+        <h2>SOSYAL MEDIA</h2>
+        <div class="sosyal-ikonlar">
+          <a href="#" aria-label="Instagram"><img src="images/ikon-instagram.png" width="47" height="47" alt=""></a>
+          <a href="#" aria-label="X"><img src="images/ikon-x.png" width="46" height="47" alt=""></a>
+          <a href="#" aria-label="TikTok"><img src="images/ikon-tiktok.png" width="46" height="52" alt=""></a>
+          <a href="#" aria-label="LinkedIn"><img src="images/ikon-linkedin.png" width="52" height="52" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
